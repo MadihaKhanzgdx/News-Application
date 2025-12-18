@@ -1,0 +1,116 @@
+body{
+    overflow-x: hidden;
+}
+/* Cards */
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  background-color: #fff;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+/* Card image overlay for professional look */
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Gradient overlay on image */
+.card-img-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1rem;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0));
+  color: #fff;
+}
+
+/* Card body */
+.card-body {
+  padding: 1rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #212529;
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #495057;
+  height: 60px;
+  overflow: hidden;
+}
+
+/* Card date */
+.card-date {
+  font-size: 0.8rem;
+  color: #6c757d;
+  margin-bottom: 8px;
+}
+
+/* Read More link */
+.card-body a {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #fff;
+  background-color: #0d6efd;
+  transition: all 0.3s ease;
+}
+
+.card-body a:hover {
+  background-color: #0b5ed7;
+  transform: translateY(-2px);
+}
+
+/* Search button */
+#searchForm .btn {
+  border-radius: 50px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #0d6efd;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+#searchForm .btn:hover {
+  background-color: #0b5ed7;
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+.card-body a {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.25rem 0.6rem;  
+  border-radius: 5px;       
+  font-weight: 500;
+  font-size: 0.75rem;        
+  color: #0d6efd;           
+  background-color: rgba(13,110,253,0.1); 
+  transition: all 0.3s ease;
+}
+
+.card-body a:hover {
+  background-color: #0d6efd; 
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
