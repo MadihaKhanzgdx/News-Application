@@ -1,7 +1,6 @@
 body{
     overflow-x: hidden;
 }
-/* Cards */
 .card {
   border-radius: 12px;
   overflow: hidden;
@@ -16,7 +15,6 @@ body{
   box-shadow: 0 12px 24px rgba(0,0,0,0.15);
 }
 
-/* Card image overlay for professional look */
 .card-img-top {
   width: 100%;
   height: 200px;
@@ -24,7 +22,6 @@ body{
   display: block;
 }
 
-/* Gradient overlay on image */
 .card-img-overlay {
   position: absolute;
   bottom: 0;
@@ -35,7 +32,6 @@ body{
   color: #fff;
 }
 
-/* Card body */
 .card-body {
   padding: 1rem;
 }
@@ -54,14 +50,12 @@ body{
   overflow: hidden;
 }
 
-/* Card date */
 .card-date {
   font-size: 0.8rem;
   color: #6c757d;
   margin-bottom: 8px;
 }
 
-/* Read More link */
 .card-body a {
   display: inline-block;
   text-decoration: none;
@@ -79,7 +73,7 @@ body{
   transform: translateY(-2px);
 }
 
-/* Search button */
+
 #searchForm .btn {
   border-radius: 50px;
   padding: 0.5rem 1.5rem;

@@ -2,7 +2,7 @@ let cards = document.getElementById("cards");
 let input = document.getElementById("input");
 function searchData() {
     cards.innerHTML = "";
-let API =   `https://newsapi.org/v2/everything?q=${input.value}&from=2025-11-18&sortBy=publishedAt&apiKey=970d53d71073471ab57cf0d65ecce3b0`
+let API =   `https://newsapi.org/v2/everything?q=${input.value}&sortBy=publishedAt&apiKey=970d53d71073471ab57cf0d65ecce3b0`
 if (input.value.trim() === "") {
   alert("Please enter a search term");
   return;
@@ -34,5 +34,6 @@ cards.innerHTML += `
 })
 }).catch(error => console.log(error));
 }
+
 
     
